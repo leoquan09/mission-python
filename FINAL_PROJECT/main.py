@@ -11,6 +11,7 @@ are looking for. There is also just a main function and some helper functions ou
 All the main function does is run all the print statements and get the users inputs. Made it
 kind of concise so that it is easier to shift over to using tkinter next week :P
 '''
+
 class Student:
     '''
     Student class with info for each student and helper functions like getters and setters
