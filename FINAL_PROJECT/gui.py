@@ -292,7 +292,6 @@ class StudentManagementGUI:
         messagebox.showinfo("Bye", "Thanks for using the Student Course Management System.")
         self.window.destroy()
 
-if __name__ == "__main__":
-  window = tk.Tk()
-  app = StudentManagementGUI(window)
-  window.mainloop()
+window = tk.Tk()
+app = StudentManagementGUI(window)
+window.mainloop()
